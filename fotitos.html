@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería</title>
+
+    <style>
+        body{
+            margin: 0;
+            background-color: #ffece3;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        nav{
+            background-color: #f9e0e0;
+            padding: 15px;
+        }
+
+        nav a{
+            color: black;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 10px 20px;
+        }
+
+        nav a:hover{
+            color: #ffc2c2;
+        }
+
+        h1{
+            color: #ff7d7d;
+            margin-top: 30px;
+        }
+
+        .galeria{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .galeria img{
+            width: 250px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid #003366;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Volver al Inicio</a>
+    </nav>
+
+    <h1>tú y yo</h1>
+
+    <div class="galeria">
+        <img src="koenkaori1.jpg" alt="us">
+        <img src="koenkaori2.jpg" alt="us">
+        <img src="koenkaori3.jpg" alt="us">
+        <img src="koenkaori4.jpg" alt="us">
+    </div>
+
+</body>
+</html>
